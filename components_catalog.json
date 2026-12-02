@@ -1,0 +1,68 @@
+{
+  "payload": {
+    "type": "catalog",
+    "schema": 1,
+    "version": 3,
+    "issued": "2026-12-02",
+    "components": [
+      {
+        "kind": "ocr-language",
+        "name": "deu",
+        "version": "4.1.0",
+        "platform": "any",
+        "url": "https://github.com/tesseract-ocr/tessdata_fast/raw/4.1.0/deu.traineddata",
+        "sha256": "19d219bbb6672c869d20a9636c6816a81eb9a71796cb93ebe0cb1530e2cdb22d",
+        "size": 1525436,
+        "license": "Apache-2.0",
+        "requires": {
+          "tesseract": ">=4"
+        }
+      },
+      {
+        "kind": "ocr-language",
+        "name": "eng",
+        "version": "4.1.0",
+        "platform": "any",
+        "url": "https://github.com/tesseract-ocr/tessdata_fast/raw/4.1.0/eng.traineddata",
+        "sha256": "7d4322bd2a7749724879683fc3912cb542f19906c83bcc1a52132556427170b2",
+        "size": 4113088,
+        "license": "Apache-2.0",
+        "requires": {
+          "tesseract": ">=4"
+        }
+      },
+      {
+        "kind": "ocr-language",
+        "name": "rus",
+        "version": "4.1.0",
+        "platform": "any",
+        "url": "https://github.com/tesseract-ocr/tessdata_fast/raw/4.1.0/rus.traineddata",
+        "sha256": "e16e5e036cce1d9ec2b00063cf8b54472625b9e14d893a169e2b0dedeb4df225",
+        "size": 3861738,
+        "license": "Apache-2.0",
+        "requires": {
+          "tesseract": ">=4"
+        }
+      },
+      {
+        "kind": "norms",
+        "name": "norms",
+        "version": "2026120201",
+        "platform": "any",
+        "url": "https://github.com/RuslanSadykov/FamilyFinancesLight-updates/releases/download/norms-2026120201/norms-2026120201.json",
+        "sha256": "1c5f3ecd3d02a20d91049ebc06b0f154d970d7a2037c470a8c45bf92d341ecf4",
+        "size": 91598,
+        "license": "project",
+        "requires": {
+          "norms-format": ">=1"
+        }
+      }
+    ]
+  },
+  "signatures": [
+    {
+      "key_id": "ff-dev-202612-signing",
+      "signature": "TGCdSMXVMhjUo/CKKNUBPgqDgbkYMzDRd+jUJ8IxMPZjWjHBoFR8P41C0yZjI1M0/T9+tLnCD/UkCmuQ8EflAQ=="
+    }
+  ]
+}
